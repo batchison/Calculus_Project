@@ -1065,7 +1065,7 @@
           </pg-code>-->
           <statement>
             <p>
-            <m>\ds \sum_{n=0}^{\infty}\frac{n+3}{n^2+1}</m>
+            <m>\ds \sum_{n=1}^{\infty}\frac{n+3}{n^2+1}</m>
             </p>
           </statement>
           <answer>
