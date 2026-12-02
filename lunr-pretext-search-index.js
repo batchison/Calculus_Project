@@ -2599,7 +2599,7 @@ var ptx_lunr_docs = [
   "type": "Chapter",
   "number": "4",
   "title": "Sequences and Series",
-  "body": " Sequences and Series    Review Exercises    Determine the term of the given sequence.                                                                                          Determine whether the sequence converges or diverges. If convergent, give the limit of the sequence.           converges to              converges to              converges to              converges to              diverges             converges to              converges to              converges to              converges to              diverges             converges to              diverges             diverges             converges to              diverges             converges to         Determine whether the sequence is bounded, bounded above, bounded below, or none of the above.           bounded             neither bounded above or below             bounded             bounded below             bounded below             bounded        Determine whether the sequence is monotonically increasing or decreasing. If it is not, determine if there is an such that it is monotonic for all .           decreasing             increasing             increasing for all              decreasing for all              decreasing for all              decreasing for all              increasing for all              decreasing for all         Express each of the given geometric series as where is a non-zero constant and determine whether the series converges or diverges. If it converges, state what it converges to.                                                                                           Express as a convergent geometric series and find its equivalent fraction.            Express each of the given geometric series as where is a non-zero constant and determine whether the series converges or diverges. If it converges, state what it converges to.                                        diverges                     "
+  "body": " Sequences and Series    Review Exercises    Determine the term of the given sequence.                                                                                          Determine whether the sequence converges or diverges. If convergent, give the limit of the sequence.           converges to              converges to              converges to              converges to              diverges             converges to              converges to              converges to              converges to              diverges             converges to              diverges             diverges             converges to              diverges             converges to         Determine whether the sequence is bounded, bounded above, bounded below, or none of the above.           bounded             neither bounded above or below             bounded             bounded below             bounded below             bounded        Determine whether the sequence is monotonically increasing or decreasing. If it is not, determine if there is an such that it is monotonic for all .           decreasing             increasing             increasing for all              decreasing for all              decreasing for all              decreasing for all              increasing for all              decreasing for all         Express each of the given geometric series as where is a non-zero constant and determine whether the series converges or diverges. If it converges, state what it converges to.                                                                                           Express as a convergent geometric series and find its equivalent fraction.            Express each of the given geometric series as where is a non-zero constant and determine whether the series converges or diverges. If it converges, state what it converges to.                                        diverges                      Determine the convergence of the given series using any of the applicable tests from the chapter.           Diverges             Converges             Diverges             Diverges             Converges             Converges             Diverges             Converges             Converges             Diverges             Converges             Converges             Converges             Diverges             Converges             Diverges             Diverges             Converges             Diverges             Diverges             Diverges             Converges             Diverges             Diverges             Converges             Diverges             Diverges       "
 },
 {
   "id": "ex-sequence-nth-term-review-1",
@@ -3023,6 +3023,249 @@ var ptx_lunr_docs = [
   "number": "4.47",
   "title": "",
   "body": "             "
+},
+{
+  "id": "ex-convergence-review-1",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-1",
+  "type": "Exercise",
+  "number": "4.48",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-2",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-2",
+  "type": "Exercise",
+  "number": "4.49",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-3",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-3",
+  "type": "Exercise",
+  "number": "4.50",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-4",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-4",
+  "type": "Exercise",
+  "number": "4.51",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-5",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-5",
+  "type": "Exercise",
+  "number": "4.52",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-6",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-6",
+  "type": "Exercise",
+  "number": "4.53",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-7",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-7",
+  "type": "Exercise",
+  "number": "4.54",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-8",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-8",
+  "type": "Exercise",
+  "number": "4.55",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-9",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-9",
+  "type": "Exercise",
+  "number": "4.56",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-10",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-10",
+  "type": "Exercise",
+  "number": "4.57",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-11",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-11",
+  "type": "Exercise",
+  "number": "4.58",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-12",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-12",
+  "type": "Exercise",
+  "number": "4.59",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-13",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-13",
+  "type": "Exercise",
+  "number": "4.60",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-14",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-14",
+  "type": "Exercise",
+  "number": "4.61",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-15",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-15",
+  "type": "Exercise",
+  "number": "4.62",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-16",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-16",
+  "type": "Exercise",
+  "number": "4.63",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-17",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-17",
+  "type": "Exercise",
+  "number": "4.64",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-18",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-18",
+  "type": "Exercise",
+  "number": "4.65",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-19",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-19",
+  "type": "Exercise",
+  "number": "4.66",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-20",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-20",
+  "type": "Exercise",
+  "number": "4.67",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-21",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-21",
+  "type": "Exercise",
+  "number": "4.68",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-22",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-22",
+  "type": "Exercise",
+  "number": "4.69",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-23",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-23",
+  "type": "Exercise",
+  "number": "4.70",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-24",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-24",
+  "type": "Exercise",
+  "number": "4.71",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-25",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-25",
+  "type": "Exercise",
+  "number": "4.72",
+  "title": "",
+  "body": "        Converges    "
+},
+{
+  "id": "ex-convergence-review-26",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-26",
+  "type": "Exercise",
+  "number": "4.73",
+  "title": "",
+  "body": "        Diverges    "
+},
+{
+  "id": "ex-convergence-review-27",
+  "level": "2",
+  "url": "exercises-sequences-and-series-review.html#ex-convergence-review-27",
+  "type": "Exercise",
+  "number": "4.74",
+  "title": "",
+  "body": "        Diverges    "
 },
 {
   "id": "selected-answers",
