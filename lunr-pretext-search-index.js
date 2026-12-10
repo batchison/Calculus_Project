@@ -10,6 +10,15 @@ var ptx_lunr_docs = [
   "body": "  "
 },
 {
+  "id": "preface-review",
+  "level": "1",
+  "url": "preface-review.html",
+  "type": "Preface",
+  "number": "",
+  "title": "Preface",
+  "body": "  Motivation  This site contains review exercises for Calculus. It is an incomplete, independent intiative undertaken by the author beginning in Fall 2026 to supplement the APEX Calculus textbook.  Priority has been given to the integral calculus chapters, with plans to include review sections for all chapters of the text (differential, integral, and multivariate).  Notification of any errors or typos and suggested inclusions for missing or incomplete sections are welcome, and can be emailed to batchison@framingham.edu .   "
+},
+{
   "id": "chapter_integration",
   "level": "1",
   "url": "chapter_integration.html",
