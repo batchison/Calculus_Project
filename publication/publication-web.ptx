@@ -17,7 +17,7 @@
       <fillin textstyle="underline" mathstyle="underline"/>
     </common>
     <!-- HTML-Specific Options -->
-    <html>
+    <html visibility="public">
         <calculator model="geogebra-graphing"/>
         <brandlogo url="http://www.apexcalculus.com" source="images/FSU_Shield_Full_Color.png"/>
         <index-page ref="apex-calculus"/>

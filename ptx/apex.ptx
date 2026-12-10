@@ -56,7 +56,7 @@
 <!--          <holder>Gregory Hartman</holder>
           <minilicense>Creative Commons BY NC</minilicense>-->
           <shortlicense>
-            Licensed to the public under Creative Commons Attribution-Noncommercial 4.0 International Public License
+            This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit <url href="https://creativecommons.org/licenses/by-nc-sa/4.0/">creativecommons.org/licenses/by-nc-sa/4.0</url>
           </shortlicense>
         </copyright>
       </bibinfo>
@@ -67,7 +67,7 @@
       <colophon label="colophon">
         <colophon-items/>
       </colophon>
-
+      <xi:include href="./preface-review.ptx"/>
 <!--      <xi:include href="./acknowledgement.ptx"/>
       <xi:include href="./preface.ptx"/>
       <xi:include href="./preface-history.ptx"/>-->
